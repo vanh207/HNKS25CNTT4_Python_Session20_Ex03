@@ -1,0 +1,21 @@
+2026-06-10 09:25:01,243 - INFO - User viewed the match list
+2026-06-10 09:25:14,128 - INFO - Match M03 added successfully
+2026-06-10 09:25:16,382 - INFO - User viewed the match list
+2026-06-10 09:25:22,618 - WARNING - User tried to update non-existing match M04
+2026-06-10 09:25:43,431 - ERROR - Negative score input detected: -1
+2026-06-10 09:25:52,883 - ERROR - Invalid score input. Error: invalid literal for int() with base 10: 'ádasdasd'
+2026-06-10 09:26:26,536 - INFO - Match M03 score updated successfully
+2026-06-10 09:26:29,423 - INFO - User viewed the match list
+2026-06-10 09:47:54,151 - INFO - User viewed the match list
+2026-06-10 09:47:56,763 - INFO - User generated tournament report.
+2026-06-10 09:53:25,309 - INFO - User Escape Succesful ;-;
+2026-06-10 13:34:02,146 - INFO - User viewed the match list
+2026-06-10 13:34:05,356 - WARNING - Match ID M01 already exists
+2026-06-10 13:34:14,742 - WARNING - User tried to add a match with empty team name
+2026-06-10 20:43:58,119 - INFO - User viewed the match list
+2026-06-10 20:44:09,994 - INFO - Match M03 added successfully
+2026-06-10 20:44:11,237 - INFO - User viewed the match list
+2026-06-10 20:44:24,121 - INFO - Match M03 score updated successfully
+2026-06-10 20:44:24,998 - INFO - User viewed the match list
+2026-06-10 20:44:29,102 - INFO - User generated tournament report.
+2026-06-10 20:44:36,672 - INFO - User Escape Succesful ;-;
